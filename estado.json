@@ -1,10 +1,51 @@
 {
- "vistas": [],
+ "vistas": [
+  {
+   "key": "https://boxd.it/f69M",
+   "title": "Roma",
+   "at": 1793130801201
+  }
+ ],
  "historial": [
   {
-   "title": "Pan's Labyrinth",
-   "uri": "https://boxd.it/28No",
-   "at": 1792608875128
+   "title": "Roma",
+   "uri": "https://boxd.it/f69M",
+   "at": 1793130773320
+  },
+  {
+   "title": "La Dolce Vita",
+   "uri": "https://boxd.it/2anC",
+   "at": 1793130760983
+  },
+  {
+   "title": "Dog Day Afternoon",
+   "uri": "https://boxd.it/29bg",
+   "at": 1793130747596
+  },
+  {
+   "title": "Green Book",
+   "uri": "https://boxd.it/hErk",
+   "at": 1793130729092
+  },
+  {
+   "title": "Poetry",
+   "uri": "https://boxd.it/JAs",
+   "at": 1793130709305
+  },
+  {
+   "title": "Warrior",
+   "uri": "https://boxd.it/i3G",
+   "at": 1793130675210
+  },
+  {
+   "title": "Barry Lyndon",
+   "uri": "https://boxd.it/25A2",
+   "at": 1793130662643
+  },
+  {
+   "title": "Apocalypse Now",
+   "uri": "https://boxd.it/6ZS",
+   "at": 1793130640414
   }
  ]
 }
